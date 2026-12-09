@@ -12,7 +12,7 @@ Individual submission. The slides, speaker notes and recording were prepared wit
 | Material | Link |
 | --- | --- |
 | GitHub repository | [B02 repository](https://github.com/vistula-team-project-72657/b02-http-rest-json) |
-| YouTube recording (41:39) | Add the YouTube URL after uploading the recording |
+| YouTube recording (41:39) | [Watch on YouTube](https://youtu.be/_Ffib6kc-kg) |
 | Editable PowerPoint | [presentation.pptx](https://github.com/vistula-team-project-72657/b02-http-rest-json/blob/main/presentation.pptx) |
 
 The PowerPoint contains the full narration in the speaker notes for every slide. The recording follows the slides in order. HTTP messages use a fictional task API as a theoretical example.
